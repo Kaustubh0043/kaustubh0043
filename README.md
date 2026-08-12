@@ -1,5 +1,27 @@
 # 💫 About Me:
-🔭 I’m currently working on  <br>MindEase – a smart mental wellness app for students with personalized experiences  <br><br>👯 I’m looking to collaborate on  <br>Innovative web apps, startup ideas, and AI-driven projects  <br><br>🤝 I’m looking for help with  <br>Building scalable backend systems and integrating intelligent features  <br><br>🌱 I’m currently learning  <br>Full Stack Development, Advanced Java, and DSA  <br><br>💬 Ask me about  <br>Project building, debugging, and turning ideas into real apps  <br><br>⚡ Fun fact  <br>Introvert + Gamer 🎮 | Grinding both code and competitive games
+🔭 I’m currently working on
+Brainstorming my next big full-stack project and exploring new open-source technologies
+
+✅ Recent Projects & Creations
+- **PathPilot AI**: An AI-powered Career Development Platform built with Spring Boot, FastAPI, Gemini RAG, and React.
+- **MindEase**: A personalized student mental wellness app featuring secure JWT authentication and custom trackers.
+- **College Discovery Platform**: A Next.js 14, Express, and PostgreSQL-driven university ranking and matching portal.
+
+👯 I’m looking to collaborate on
+Innovative web apps, startup ideas, and impactful AI-driven projects
+
+🤝 I’m looking for help with
+Designing scalable microservice backends and integrating advanced intelligent APIs
+
+🌱 I’m currently learning
+Full Stack Development, Advanced Java (Spring Framework), and DSA
+
+💬 Ask me about
+Project building, debugging, and transforming user-centric ideas into real apps
+
+⚡ Fun fact
+Introvert + Gamer 🎮 | Grinding both code and competitive games with the same level of focus
+
 
 
 ## 🌐 Socials:
