@@ -220,19 +220,26 @@ A digital library management application featuring role-based access, book manag
 
 <div align="center">
 
-<img width="48%" src="https://github-readme-stats.shion.dev/api?username=kaustubh0043&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Statistics" />
-
-<img width="48%" src="https://github-readme-stats.shion.dev/api/top-langs/?username=kaustubh0043&theme=tokyonight&hide_border=true&layout=compact" alt="Top Languages" />
-
-<br/>
-
-<img width="70%" src="https://streak-stats.demolab.com/?user=kaustubh0043&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+<img width="54%" src="./profile/stats.svg" alt="GitHub statistics" />
+<img width="42%" src="./profile/top-langs.svg" alt="Top languages" />
 
 <br/>
 
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=kaustubh0043&theme=tokyo-night&hide_border=true&area=true" alt="Contribution Activity" />
+<img width="70%" src="https://streak-stats.demolab.com/?user=kaustubh0043&theme=tokyonight&hide_border=true" alt="GitHub streak" />
 
 </div>
+
+### Contribution activity
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./profile/snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./profile/snake-light.svg" />
+    <img width="95%" alt="Animated neon snake traversing my GitHub contribution calendar" src="./profile/snake-dark.svg" />
+  </picture>
+</p>
+
+<p align="center"><sub>Public GitHub statistics and contribution artwork are refreshed daily with GitHub Actions.</sub></p>
 
 ---
 
@@ -248,21 +255,14 @@ I believe the best software is built at the intersection of engineering, creativ
 
 ## Make something memorable
 
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/social?username=kaustubh0043&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F126191116%3Fu%3D98468e7120bac121b0604da7b59429f4d080d7a0%26v%3D4" alt="Connect with Kaustubh" />
-</p>
-
 <div align="center">
-
-**Open to full-stack opportunities, freelance projects, and innovative collaborations.**
-
-[LinkedIn](https://www.linkedin.com/in/kaustubh-jadhav-6a2216248/) · [Email](mailto:Kaustubhjadhav0043@gmail.com) · [GitHub](https://github.com/Kaustubh0043) · [Instagram](https://www.instagram.com/kaustubhh.jadhav/)
 
 **Let's build something meaningful.**
 
-<sub>Designed with intention. Built with curiosity. Powered by code.</sub>
+Open to full-stack opportunities, freelance projects, and innovative collaborations.
 
-<br/>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kaustubh-jadhav-6a2216248/)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:Kaustubhjadhav0043@gmail.com)
 
 <sub>Kaustubh Jadhav · Creative Portfolio · Inspired by <a href="https://www.gitskins.com">GitSkins</a></sub>
 
